@@ -20,8 +20,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/example/gptforge"
-Repository = "https://github.com/example/gptforge"
+Homepage = "https://github.com/williamcs50/gptforge-agentic"
+Repository = "https://github.com/williamcs50/gptforge-agentic"
 
 [project.scripts]
 gptforge = "gptforge.cli:main"
