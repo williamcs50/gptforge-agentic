@@ -47,7 +47,9 @@ def test_forward_output_shape_for_expected_dimensions() -> None:
     assert out.shape == (batch_size, seq_len, d_head)
 
 
-def test_causal_mask_keeps_first_token_output_identical_when_later_token_changes() -> None:
+def test_causal_mask_keeps_first_token_output_identical_when_later_token_changes() -> (
+    None
+):
     """
     Causal masking prevents future-token changes from affecting earlier outputs.
 
@@ -133,3 +135,7 @@ def test_forward_without_mask_matches_manual_unmasked_computation() -> None:
     assert out.shape == (batch_size, seq_len, d_head)
     assert np.all(np.isfinite(out))
     assert np.allclose(out, expected, atol=1e-10)
+
+
+if __name__ == "__main__":
+    pytest.main([__file__, "-q", "-s"])

@@ -1,0 +1,2 @@
+[console_scripts]
+gptforge = gptforge.cli:main
