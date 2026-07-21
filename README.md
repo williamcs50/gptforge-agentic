@@ -1,7 +1,8 @@
-# GPTForge 2.0
+# GPTForge
 
-Production-ready, nanoGPT-style language model training project with a clean Python package,
-typed APIs, and an ergonomic command-line interface.
+A nanoGPT-style language model implemented from scratch: self-attention in NumPy,
+a PyTorch training loop with warmup and cosine decay, checkpointing, and a CLI
+for training and sampling.
 
 ## Installation
 
@@ -113,8 +114,8 @@ The benchmark summary includes:
 ## Package Layout
 
 - `gptforge/` - package with CLI, config, model, and training runtime
-- `attention.py` - NumPy self-attention exercise implementation
-- `feedforward.py` - feedforward/block exercise implementation
+- `attention.py` - self-attention implemented in NumPy
+- `feedforward.py` - feedforward network and transformer block
 - `data_pipeline.py` - tokenizer and dataloader utilities
 - `tests/` - pytest suites for model, attention, and feedforward components
 
