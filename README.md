@@ -19,7 +19,7 @@ pip install pytest numpy
 python -m venv .venv
 source .venv/bin/activate
 pip install -U pip
-pip install "git+https://github.com/<your-org>/gptforge.git"
+pip install "git+https://github.com/williamcs50/gptforge.git"
 ```
 
 ## Quick Start
