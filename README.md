@@ -1,8 +1,8 @@
 # GPTForge
  
-A nanoGPT-style language model implemented from scratch: self-attention in NumPy,
-a PyTorch training loop with warmup and cosine decay, checkpointing, and a CLI
-for training and sampling.
+A nanoGPT-style language model with self-attention in NumPy, a PyTorch training
+loop (warmup and cosine decay, gradient clipping, checkpointing), and a CLI for
+training and sampling.
  
 ## Installation
  
@@ -115,9 +115,8 @@ The benchmark summary includes:
 - `feedforward.py` - feedforward network and transformer block
 - `data_pipeline.py` - tokenizer and dataloader utilities
 - `tests/` - pytest suites for model, attention, and feedforward components
-## What I built
+## About
  
-The self-attention (NumPy), the transformer block, and the PyTorch training loop
-are implemented from scratch, including the warmup and cosine-decay schedule,
-gradient clipping, and checkpointing. Built this to understand the mechanics of a
-GPT end to end, from the attention math up to the training runtime.
+A learning project built with AI assistance to work through the internals of a
+GPT-style model: the attention mechanism, the transformer block, and the training
+loop.
